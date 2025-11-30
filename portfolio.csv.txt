@@ -1,0 +1,3 @@
+category,amount
+Equity,70000
+Debt,30000
